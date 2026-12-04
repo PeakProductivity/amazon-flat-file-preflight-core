@@ -1,0 +1,27 @@
+{
+  "name": "amazon-flat-file-preflight-core",
+  "version": "1.0.0",
+  "description": "Zero-dependency browser and Node.js preflight engine for Amazon Seller Central flat files: GTIN check digits, Excel leading-zero UPC detection, O(N) parent-child variation family validation, and Proof-of-Fix multiset diffs.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "flat-file-preflight": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/preflight.test.js"
+  },
+  "keywords": [
+    "amazon-seller-central",
+    "amazon-flat-file",
+    "gtin-validator",
+    "upc-check-digit",
+    "catalog-validation",
+    "ecommerce",
+    "browser-local"
+  ],
+  "homepage": "https://apps66.com/amazon-flat-file-checker",
+  "license": "MIT"
+}
